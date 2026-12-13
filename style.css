@@ -1,0 +1,277 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+header {
+  background-color: rgb(63, 63, 252);
+  height: 100px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+h1 {
+  color: black;
+  font-family: "Oswald", sans-serif;
+  font-weight: 500;
+  font-size: 56px;
+  text-align: center;
+  width: 100%;
+}
+footer {
+  min-height: 100px;
+  margin-top: 20px;
+  padding: 20px;
+  border-top: 5px solid black;
+  background-color: rgb(63, 63, 252);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+footer h2 {
+  color: black;
+  font-weight: 500;
+  font-size: 32px;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+nav {
+  background-color: black;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+nav a {
+  margin: 0 15px;
+}
+section[id] {
+  scroll-margin-top: 40px;
+}
+.carre {
+  min-height: 500px;
+  background-color: rgb(63, 63, 252);
+  margin: 10px;
+  border-radius: 25px;
+  border: 2px solid black;
+}
+.carre-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 10px;
+  gap: 10px;
+}
+.rectangle,
+.rectangle2 {
+  min-height: 200px;
+  padding: 10px;
+  box-sizing: border-box;
+  background-color: rgb(63, 63, 252);
+  margin: 10px 20px;
+  border-radius: 25px;
+  border: 2px solid black;
+}
+
+.rectangle2 {
+  min-height: 350px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#donation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  height: 300px;
+  margin: 30px auto 10px;
+  min-height: 0;
+}
+
+#donation form {
+  width: 220px;
+  text-align: left;
+  gap: 6px;
+}
+
+#donation h2 {
+  width: 100%;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+#donation input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  border: 2px solid black;
+  border-radius: 8px;
+  background-color: white;
+}
+
+#donation button {
+  margin-top: 4px;
+  padding: 6px 12px;
+  border: 2px solid black;
+  border-radius: 8px;
+  background-color: black;
+  color: white;
+}
+
+#donation button:hover {
+  background-color: rgb(63, 63, 252);
+  color: black;
+}
+.retour-haut {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: black;
+  color: white;
+  border-radius: 50%;
+  padding: 10px;
+  border: 2px solid black;
+  transition: 0.4s;
+}
+.retour-haut:hover {
+  background-color: rgb(63, 63, 252);
+  color: black;
+  transform: scale(1.2);
+}
+footer ion-icon {
+  font-size: 20px;
+  margin: 5px 2px;
+}
+.reseaux a:nth-of-type(1) {
+  color: #e1306c;
+}
+
+.reseaux a:nth-of-type(2) {
+  color: red;
+}
+
+.reseaux a:nth-of-type(3) {
+  color: #1877f2;
+}
+.reseaux {
+  display: flex;
+  gap: 2px;
+  position: absolute;
+  bottom: 5px;
+  left: 10px;
+}
+
+.reseaux a {
+  font-size: 30px;
+  margin: 0;
+}
+
+.references {
+  text-align: center;
+  width: 100%;
+  margin: 0 auto;
+}
+p {
+  text-align: left;
+  margin: 15px 50px;
+  text-indent: 20px;
+}
+iframe {
+  display: block;
+  height: 200px;
+  margin: 0 auto;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+#equipements {
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.contenu-equipements {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contenu-equipements div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contenu-equipements p {
+  flex: 1;
+  font-size: 12px;
+  line-height: 1.3;
+  margin: 0;
+  text-indent: 0;
+}
+
+.contenu-equipements img {
+  width: 90px;
+  height: 65px;
+  object-fit: cover;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+h2 {
+  text-align: center;
+  margin-top: 3px;
+  font-family: "Oswald", sans-serif;
+}
+
+h2::after {
+  content: " ⚽";
+}
+
+.references h2 {
+  margin-bottom: 10px;
+}
+
+.references h3 {
+  margin: 8px 0;
+}
+
+.references ul {
+  list-style: none;
+}
+
+.references li {
+  margin: 4px 0;
+  font-size: 12px;
+}
+
+.references a {
+  color: black;
+  text-decoration: underline;
+}
+
+.references a:hover {
+  color: white;
+}
+header {
+  position: relative;
+}
+
+header a {
+  position: absolute;
+  right: 20px;
+  color: black;
+  font-size: 16px;
+  font-weight: bold;
+}
